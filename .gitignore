@@ -1,6 +1,7 @@
 # Flutter / Dart
 .packages
 .pub/
+build/
 .flutter-plugins
 .flutter-plugins-dependencies
 .metadata

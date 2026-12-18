@@ -1,0 +1,8 @@
+﻿ M .dart_tool/package_config.json
+ M .dart_tool/package_graph.json
+ M pubspec.lock
+?? .dart_tool/dartpad/
+?? analysis_options.yaml
+?? gs.txt
+?? test/
+?? web/
