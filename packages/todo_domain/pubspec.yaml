@@ -1,0 +1,7 @@
+name: todo_domain
+description: Pure Dart domain model and repository contract for the To-Do app.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
